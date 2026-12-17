@@ -1,0 +1,12 @@
+# Service типу ClusterIP — доступний лише всередині кластера
+apiVersion: v1
+kind: Service
+metadata:
+  name: web-v4-svc
+spec:
+  type: ClusterIP
+  selector:
+    app: web-v4
+  ports:
+    - port: 80
+      targetPort: 80
